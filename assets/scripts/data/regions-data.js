@@ -11,7 +11,7 @@ export const REGIONS_DATA = [
 			'40% (80°) min bottled',
 			'produced in Scotland',
 		],
-		bottleImage: 'assets/images/regions/region-scotch.webp',
+		bottleImage: 'assets/images/regions/region-scotland.webp',
 		mapBaseImage: 'assets/images/map/map-all-base.png',
 		mapAllHighlightImage: 'assets/images/map/map-all-highlight.png',
 		legalFramework: [
@@ -72,7 +72,7 @@ export const REGIONS_DATA = [
 			'40% (80°) min bottled',
 			'produced in Ireland',
 		],
-		bottleImage: 'assets/images/regions/region-irish.webp',
+		bottleImage: 'assets/images/regions/region-ireland.webp',
 		legalFramework: [
 			{ label: 'Production location', value: 'Entirely produced at a distillery on the island of Ireland (Republic and Northern Ireland).' },
 			{ label: 'Grain base', value: 'Malted grains required, with or without additional unmalted whole grains.' },
@@ -118,7 +118,7 @@ export const REGIONS_DATA = [
 			'40% (80°) min bottled',
 			'produced in United States',
 		],
-		bottleImage: 'assets/images/regions/region-bourbon.webp',
+		bottleImage: 'assets/images/regions/region-usa.webp',
 		legalFramework: [
 			{ label: 'Production location', value: 'Entirely produced at a distillery in the United States.' },
 			{ label: 'Grain base', value: 'Any grain or combination of grains permitted; specific minimums required by category.' },
@@ -209,7 +209,7 @@ export const REGIONS_DATA = [
 			'40% (80°) min bottled',
 			'produced in Japan',
 		],
-		bottleImage: 'assets/images/regions/region-japanese.webp',
+		bottleImage: 'assets/images/regions/region-japan.webp',
 		legalFramework: [
 			{ label: 'Production location', value: 'Entirely produced at a distillery in Japan.' },
 			{ label: 'Grain base', value: 'Malted grains required; additional unmalted grains permitted.' },
@@ -251,7 +251,7 @@ export const REGIONS_DATA = [
 			'40% (80°) min bottled',
 			'produced in Canada',
 		],
-		bottleImage: 'assets/images/regions/region-canadian.webp',
+		bottleImage: 'assets/images/regions/region-canada.webp',
 		legalFramework: [
 			{ label: 'Production location', value: 'Entirely produced at a distillery in Canada.' },
 			{ label: 'Grain base', value: 'Any grain or combination of grains permitted; no specific percentages mandated.' },
@@ -282,7 +282,7 @@ export const REGIONS_DATA = [
 			'Voluntary requirements for malt whisky only (IMWA)',
 			'Primarily not legal whisky internationally (no grain requirement, molasses permitted)',
 		],
-		bottleImage: 'assets/images/regions/region-indian.webp',
+		bottleImage: 'assets/images/regions/region-india.webp',
 		legalFramework: [
 			{ label: 'Production location', value: 'No requirement that whisky be sold as "Indian" originate entirely in India; FSSAI regulates food safety of what is sold domestically rather than mandating domestic production.' },
 			{ label: 'Grain base', value: 'No national requirement to use grain at all. FSSAI\'s whisky definition permits neutral spirit distilled from molasses, cereals, or other agricultural carbohydrate sources; the large majority of Indian whisky by volume is molasses-based extra neutral alcohol (ENA).' },
@@ -329,7 +329,7 @@ export const REGIONS_DATA = [
 			'40% (80°) min bottled',
 			'No domestic-production requirement',
 		],
-		bottleImage: 'assets/images/regions/region-taiwanese.webp',
+		bottleImage: 'assets/images/regions/region-taiwan.webp',
 		legalFramework: [
 			{ label: 'Production location', value: 'No requirement that whisky sold as "Taiwan whisky" be entirely produced in Taiwan; the statute defines a generic tax category rather than a protected designation of origin, unlike Scotch, Irish, or Japanese whisky.' },
 			{ label: 'Grain base', value: 'Any grain, malted or not, is permitted by law. Malted barley dominates in practice, though some producers experiment with rice, wheat, and corn.' },
@@ -366,7 +366,7 @@ export const REGIONS_DATA = [
 			'37% (74°) min bottled',
 			'General country-of-origin food label requirement',
 		],
-		bottleImage: 'assets/images/regions/region-australian.webp',
+		bottleImage: 'assets/images/regions/region-australia.webp',
 		legalFramework: [
 			{ label: 'Production location', value: 'No dedicated whisky appellation exists; claims of Australian origin fall under general country-of-origin food labelling law rather than a whisky-specific mandate.' },
 			{ label: 'Grain base', value: 'Any cereal grain permitted; no malted barley requirement, so multi-grain mash bills are legally whisky.' },
@@ -450,7 +450,7 @@ export const REGIONS_DATA = [
 			'40% (80°) min bottled',
 			'no EU origin requirement',
 		],
-		bottleImage: 'assets/images/regions/region-european.webp',
+		bottleImage: 'assets/images/regions/region-european-union.webp',
 		legalFramework: [
 			{ label: 'Production location', value: 'No EU-wide requirement. Whisky produced anywhere, inside or outside the EU, may be sold as "whisky" if it meets the production rules of Regulation (EU) 2019/787. Location requirements come only from registered geographical indications (e.g., Irish Whiskey, Whisky breton, Whisky alsacien) or from stricter national rules, which member states may apply to whisky produced on their own territory.' },
 			{ label: 'Grain base', value: 'Malted cereals required, with or without whole unmalted cereal grains.' },
@@ -493,7 +493,7 @@ export const REGIONS_DATA = [
 			'40% (80°) min bottled (EU floor)',
 			'Voluntary mash bill rules only (2025 Manifesto)',
 		],
-		bottleImage: 'assets/images/regions/region-danish.webp',
+		bottleImage: 'assets/images/regions/region-denmark.webp',
 		legalFramework: [
 			{ label: 'Production location', value: 'No legal requirement (beyond general EU spirits and labeling rules) that whisky sold as "Danish" originate entirely in Denmark. The 2025 Danish Whisky Manifesto is a voluntary pledge among its ten founding distilleries rather than a geographic designation, though its signatories intend to pursue a future EU geographical indication.' },
 			{ label: 'Grain base', value: 'The EU floor requires malted cereals. The Manifesto adds category-specific mash bills on top: 100% malted barley for Danish Single Malt, and at least 51% of the named grain for Danish Rye, Wheat, or Oat Whisky.' },
