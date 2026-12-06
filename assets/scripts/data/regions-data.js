@@ -12,8 +12,8 @@ export const REGIONS_DATA = [
 			'produced in Scotland',
 		],
 		bottleImage: 'assets/images/regions/region-scotland.webp',
-		mapBaseImage: 'assets/images/map/map-all-base.png',
-		mapAllHighlightImage: 'assets/images/map/map-all-highlight.png',
+		mapBaseImage: 'assets/images/map/map-all-base.webp',
+		mapAllHighlightImage: 'assets/images/map/map-all-highlight.webp',
 		legalFramework: [
 			{ label: 'Production location', value: 'Entirely produced at a distillery in Scotland.' },
 			{ label: 'Grain base', value: 'Malted barley required for single malt; other whole grains permitted by category.' },
@@ -53,12 +53,12 @@ export const REGIONS_DATA = [
 			}
 		],
 		subRegions: [
-			{ key: 'speyside', name: 'Speyside', mapHighlightImage: 'assets/images/map/map-speyside-highlight.png', description: 'Officially a sub-region of the Highlands but recognized independently, Speyside is centered on the River Spey and has the densest concentration of distilleries in Scotland. Home to names like Glenfiddich, The Macallan, and Glenlivet, it is known for elegant, complex, fruit-forward malts that are often sweet and refined.' },
-			{ key: 'islay', name: 'Islay', mapHighlightImage: 'assets/images/map/map-islay-highlight.png', description: 'Islay is an island off Scotland\'s west coast and is famous for heavily peated, maritime whiskies. Many expressions carry high phenol levels and pungent notes of smoke, brine, medicinal seaweed, and coastal peat, with Laphroaig, Ardbeg, and Lagavulin among its defining distilleries.' },
-			{ key: 'highlands', name: 'Highlands', mapHighlightImage: 'assets/images/map/map-highlands-highlight.png', description: 'The Highlands are Scotland\'s largest whisky region, stretching north of the line from Greenock to Dundee and formally including Speyside as a sub-region. Because of its size, the region has no single required flavor profile and ranges widely from light, floral malts to robust, rich, and peated styles.' },
-			{ key: 'lowlands', name: 'Lowlands', mapHighlightImage: 'assets/images/map/map-lowlands-highlight.png', description: 'The Lowlands sit south of the Highland line and have historically been associated with lighter, grassier, gentler whiskies. The region has a tradition of triple distillation and was once an important heartland for grain whisky production.' },
-			{ key: 'campbeltown', name: 'Campbeltown', mapHighlightImage: 'assets/images/map/map-campbeltown-highlight.png', description: 'Campbeltown sits on the Kintyre peninsula and was once known as Scotland\'s whisky capital. Today it is a small but distinct region with only three operating distilleries, known for briny, oily, robust, and sometimes lightly peated whiskies from producers such as Springbank, Glen Scotia, and Glengyle.' },
-			{ key: 'islands', name: 'Islands', mapHighlightImage: 'assets/images/map/map-islands-highlight.png', description: 'The Islands grouping covers Scotch whisky made on Scotland\'s whisky-producing islands outside Islay, including Orkney, Skye, Mull, Jura, and Arran. Often treated as part of the Highlands, these malts vary widely but commonly show coastal, mineral, smoky, or maritime character.' },
+			{ key: 'speyside', name: 'Speyside', mapHighlightImage: 'assets/images/map/map-speyside-highlight.webp', description: 'Officially a sub-region of the Highlands but recognized independently, Speyside is centered on the River Spey and has the densest concentration of distilleries in Scotland. Home to names like Glenfiddich, The Macallan, and Glenlivet, it is known for elegant, complex, fruit-forward malts that are often sweet and refined.' },
+			{ key: 'islay', name: 'Islay', mapHighlightImage: 'assets/images/map/map-islay-highlight.webp', description: 'Islay is an island off Scotland\'s west coast and is famous for heavily peated, maritime whiskies. Many expressions carry high phenol levels and pungent notes of smoke, brine, medicinal seaweed, and coastal peat, with Laphroaig, Ardbeg, and Lagavulin among its defining distilleries.' },
+			{ key: 'highlands', name: 'Highlands', mapHighlightImage: 'assets/images/map/map-highlands-highlight.webp', description: 'The Highlands are Scotland\'s largest whisky region, stretching north of the line from Greenock to Dundee and formally including Speyside as a sub-region. Because of its size, the region has no single required flavor profile and ranges widely from light, floral malts to robust, rich, and peated styles.' },
+			{ key: 'lowlands', name: 'Lowlands', mapHighlightImage: 'assets/images/map/map-lowlands-highlight.webp', description: 'The Lowlands sit south of the Highland line and have historically been associated with lighter, grassier, gentler whiskies. The region has a tradition of triple distillation and was once an important heartland for grain whisky production.' },
+			{ key: 'campbeltown', name: 'Campbeltown', mapHighlightImage: 'assets/images/map/map-campbeltown-highlight.webp', description: 'Campbeltown sits on the Kintyre peninsula and was once known as Scotland\'s whisky capital. Today it is a small but distinct region with only three operating distilleries, known for briny, oily, robust, and sometimes lightly peated whiskies from producers such as Springbank, Glen Scotia, and Glengyle.' },
+			{ key: 'islands', name: 'Islands', mapHighlightImage: 'assets/images/map/map-islands-highlight.webp', description: 'The Islands grouping covers Scotch whisky made on Scotland\'s whisky-producing islands outside Islay, including Orkney, Skye, Mull, Jura, and Arran. Often treated as part of the Highlands, these malts vary widely but commonly show coastal, mineral, smoky, or maritime character.' },
 		]
 	},
 	{
