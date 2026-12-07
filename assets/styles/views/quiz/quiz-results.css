@@ -68,7 +68,7 @@
 }
 
 .quiz-breakdown__meter-fill {
-	background-color: var(--color-border-accent);
+	background-color: var(--color-border-accent-alt);
 	display: block;
 	height: 100%;
 }

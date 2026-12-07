@@ -44,6 +44,7 @@
 	--color-border-primary: var(--color-palette-ink-950-alpha-25);
 	--color-border-secondary: var(--color-palette-ink-950-alpha-15);
 	--color-border-accent: var(--color-palette-ink-950);
+	--color-border-accent-alt: var(--color-palette-ink-950);
 	--color-border-focus-visible: var(--color-palette-ink-950);
 
 	/* Links */
