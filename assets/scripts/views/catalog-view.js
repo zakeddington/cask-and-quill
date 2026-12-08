@@ -307,7 +307,7 @@ export class CatalogView {
 	onBottleToggle(elAccordion, elTrigger, isOpen) {
 		const id = elTrigger.dataset.bottleId;
 		this.state.expandedId = isOpen ? id : (this.state.expandedId === id ? null : this.state.expandedId);
-		elAccordion.querySelector('.catalog-bottle__heading')?.classList.toggle('theme--accent', isOpen);
+		elAccordion.querySelector('.catalog-bottle__heading')?.classList.toggle('theme--brown', isOpen);
 	}
 
 	getBottleById(id) {
@@ -411,7 +411,7 @@ export class CatalogView {
 
 		return `
 			<article class="catalog-bottle accordion ${isOpen ? 'is-open' : ''}">
-				<h3 class="catalog-bottle__heading${isOpen ? ' theme--accent' : ''}">
+				<h3 class="catalog-bottle__heading${isOpen ? ' theme--brown' : ''}">
 					<button
 						aria-controls="${html(panelId)}"
 						aria-expanded="${isOpen}"

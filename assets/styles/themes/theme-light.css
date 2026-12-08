@@ -1,12 +1,3 @@
-/*
- * Light theme — the site default.
- * Applied at :root, and re-applied by .theme--light on any nested element.
- *
- * Every theme (light, dark, accent) defines the COMPLETE set of color tokens,
- * so a nested theme fully replaces its parent's values — nothing leaks through.
- * When adding a token, add it to all three files.
- */
-
 :root,
 .theme--light {
 	/* Backgrounds */
@@ -124,6 +115,7 @@
 	--color-quiz-correct-text: var(--color-palette-green-600);
 	--color-quiz-incorrect: var(--color-palette-rust-700);
 	--color-quiz-incorrect-background: var(--color-palette-rust-800-alpha-10);
+	--color-quiz-incorrect-text: var(--color-palette-rust-700);
 	--color-quiz-key-text: var(--color-palette-white);
 }
 

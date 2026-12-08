@@ -55,11 +55,11 @@
 	--color-palette-brown-700-alpha-05: rgba(97, 63, 40, 0.05);
 
 	/* Rust — red-browns through burnt orange */
-	--color-palette-rust-300: #f2816a;
-	--color-palette-rust-300-alpha-15: rgba(242, 129, 106, 0.15);
+	--color-palette-rust-300: #e6450f;
 	--color-palette-rust-400: #cf4413;
 	--color-palette-rust-500: #cb3603;
 	--color-palette-rust-600: #b9370c;
+	--color-palette-rust-600-alpha-15: rgba(185, 55, 12, 0.15);
 	--color-palette-rust-700: #ac2e03;
 	--color-palette-rust-800: #712B13;  /* light theme accent */
 	--color-palette-rust-800-alpha-50: rgba(113, 43, 19, 0.5);

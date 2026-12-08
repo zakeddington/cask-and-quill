@@ -1,6 +1,6 @@
 .catalog-detail {
 	background: radial-gradient(at bottom left, var(--color-background-hero-glow) 0%, transparent 70%);
-	border-top: 2px solid var(--color-border-accent);
+	border-top: 2px solid var(--color-border-primary);
 	display: grid;
 	gap: 1rem;
 	padding: 1rem;

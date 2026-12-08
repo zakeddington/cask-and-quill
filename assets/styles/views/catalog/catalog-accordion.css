@@ -42,7 +42,11 @@
 	}
 
 	&.is-open {
-		border-color: var(--color-border-accent);
+		border-color: var(--color-border-primary);
+
+		.theme--light & {
+			border-color: var(--color-border-accent-alt);
+		}
 	}
 }
 

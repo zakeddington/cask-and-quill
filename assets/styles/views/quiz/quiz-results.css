@@ -120,7 +120,7 @@
 }
 
 .quiz-review__answer--yours span {
-	color: var(--color-quiz-incorrect);
+	color: var(--color-quiz-incorrect-text);
 	font-weight: var(--font-weight-semibold);
 	text-decoration: line-through;
 }

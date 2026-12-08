@@ -181,7 +181,7 @@
 	}
 
 	.is-incorrect & {
-		color: var(--color-quiz-incorrect);
+		color: var(--color-quiz-incorrect-text);
 	}
 }
 
