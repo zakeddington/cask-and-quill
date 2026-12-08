@@ -104,7 +104,7 @@
 	/* Bottle fill — dark icons on bright discs */
 	--color-bottle-fill-text: var(--color-background-primary);
 	--color-bottle-fill-plenty: var(--color-palette-green-400);
-	--color-bottle-fill-average: var(--color-palette-yellow-300);
+	--color-bottle-fill-average: var(--color-palette-amber-500);
 	--color-bottle-fill-low: var(--color-palette-rust-600);
 	--color-bottle-fill-x-low: var(--color-palette-rust-600);
 	--color-bottle-fill-x: var(--color-palette-parchment-200);

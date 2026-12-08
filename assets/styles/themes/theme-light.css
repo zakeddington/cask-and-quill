@@ -75,12 +75,12 @@
 	--color-button-tertiary-text-active: var(--color-palette-rust-800);
 
 	/* Buttons - Destuctive */
-	--color-button-destructive-background: var(--color-palette-rust-700);
-	--color-button-destructive-background-hover: var(--color-palette-rust-500);
-	--color-button-destructive-background-active: var(--color-palette-rust-700);
-	--color-button-destructive-border: var(--color-palette-rust-700);
-	--color-button-destructive-border-hover: var(--color-palette-rust-500);
-	--color-button-destructive-border-active: var(--color-palette-rust-700);
+	--color-button-destructive-background: var(--color-palette-rust-600);
+	--color-button-destructive-background-hover: var(--color-palette-rust-400);
+	--color-button-destructive-background-active: var(--color-palette-rust-600);
+	--color-button-destructive-border: var(--color-palette-rust-600);
+	--color-button-destructive-border-hover: var(--color-palette-rust-400);
+	--color-button-destructive-border-active: var(--color-palette-rust-600);
 	--color-button-destructive-text: var(--color-palette-white);
 	--color-button-destructive-text-hover: var(--color-palette-white);
 	--color-button-destructive-text-active: var(--color-palette-white);
@@ -103,18 +103,18 @@
 
 	/* Bottle fill */
 	--color-bottle-fill-text: var(--color-background-primary);
-	--color-bottle-fill-plenty: var(--color-palette-green-500);
-	--color-bottle-fill-average: var(--color-palette-yellow-400);
-	--color-bottle-fill-low: var(--color-palette-red-500);
-	--color-bottle-fill-x-low: var(--color-palette-red-500);
+	--color-bottle-fill-plenty: var(--color-palette-green-400);
+	--color-bottle-fill-average: var(--color-palette-amber-400);
+	--color-bottle-fill-low: var(--color-palette-rust-600);
+	--color-bottle-fill-x-low: var(--color-palette-rust-600);
 	--color-bottle-fill-x: var(--color-palette-ink-800);
 
 	/* Quiz feedback */
-	--color-quiz-correct: var(--color-palette-green-500);
-	--color-quiz-correct-background: var(--color-palette-green-500-alpha-10);
+	--color-quiz-correct: var(--color-palette-green-400);
+	--color-quiz-correct-background: var(--color-palette-green-400-alpha-15);
 	--color-quiz-correct-text: var(--color-palette-green-600);
-	--color-quiz-incorrect: var(--color-palette-rust-700);
-	--color-quiz-incorrect-background: var(--color-palette-rust-800-alpha-10);
+	--color-quiz-incorrect: var(--color-palette-rust-600);
+	--color-quiz-incorrect-background: var(--color-palette-rust-600-alpha-15);
 	--color-quiz-incorrect-text: var(--color-palette-rust-700);
 	--color-quiz-key-text: var(--color-palette-white);
 }

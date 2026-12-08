@@ -57,31 +57,17 @@
 	/* Rust — red-browns through burnt orange */
 	--color-palette-rust-300: #e6450f;
 	--color-palette-rust-400: #cf4413;
-	--color-palette-rust-500: #cb3603;
 	--color-palette-rust-600: #b9370c;
 	--color-palette-rust-600-alpha-15: rgba(185, 55, 12, 0.15);
 	--color-palette-rust-700: #ac2e03;
 	--color-palette-rust-800: #712B13;  /* light theme accent */
 	--color-palette-rust-800-alpha-50: rgba(113, 43, 19, 0.5);
 	--color-palette-rust-800-alpha-10: rgba(113, 43, 19, 0.1);
-	--color-palette-rust-900: #431507;
 
 	/* Green — status, bottle fill, quiz */
 	--color-palette-green-400: #60953b;
 	--color-palette-green-400-alpha-15: rgba(96, 149, 59, 0.15);
-	--color-palette-green-500: #2e9432;
-	--color-palette-green-500-alpha-10: rgba(46, 148, 50, 0.1);
 	--color-palette-green-600: #22702a;
-	--color-palette-green-700: #2a6302;
-	--color-palette-green-900: #155219;  /* accent theme quiz correct — 3.7:1 on amber-600 */
-
-	/* Yellow — status, bottle fill */
-	--color-palette-yellow-300: #f5c242;
-	--color-palette-yellow-400: #ffc107;
-
-	/* Red — status, bottle fill */
-	--color-palette-red-400: #ef5a3c;
-	--color-palette-red-500: #e61303;
 
 	/* Flavor Colors */
 	--color-theme-fruity: #d60127;
