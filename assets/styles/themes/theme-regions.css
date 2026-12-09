@@ -3,7 +3,6 @@
 	--color-border-primary: var(--color-palette-parchment-100-alpha-50);
 	--color-text-primary: var(--color-palette-parchment-100);
 	--color-text-secondary: var(--color-palette-white);
-	--color-text-tertiary: var(--color-palette-white);
 	--color-text-accent: var(--color-palette-white);
 	background-color: var(--color-background-primary);
 	color: var(--color-text-primary);

@@ -23,9 +23,8 @@
 	--color-background-hero-glow: var(--color-palette-wood-800);
 
 	/* Text */
-	--color-text-primary: var(--color-palette-parchment-300);   /* body copy */
+	--color-text-primary: var(--color-palette-parchment-300);   /* body copy, headings */
 	--color-text-secondary: var(--color-palette-parchment-400); /* alternate / supporting copy */
-	--color-text-tertiary: var(--color-palette-parchment-300);  /* headings */
 	--color-text-accent: var(--color-palette-amber-500);
 	--color-text-disabled: var(--color-palette-parchment-700);
 	--color-text-muted: var(--color-palette-parchment-600);

@@ -15,7 +15,7 @@
 	background-color: var(--color-palette-transparent);
 	border: 0;
 	border-top: 2px solid var(--color-border-accent);
-	color: var(--color-text-tertiary);
+	color: var(--color-text-primary);
 	cursor: pointer;
 	display: flex;
 	gap: var(--grid-gap);
