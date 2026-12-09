@@ -3,11 +3,11 @@
 
 	/* Backgrounds */
 	--color-background-primary: var(--color-palette-wood-800);
-	--color-background-secondary: var(--color-palette-cream-50-alpha-05);
-	--color-background-secondary-alt: var(--color-palette-cream-50-alpha-10);
-	--color-background-tertiary: var(--color-palette-cream-50-alpha-15);
+	--color-background-secondary: var(--color-palette-parchment-50-alpha-05);
+	--color-background-secondary-alt: var(--color-palette-parchment-50-alpha-10);
+	--color-background-tertiary: var(--color-palette-parchment-50-alpha-15);
 	--color-background-header: var(--color-palette-ink-800);
-	--color-background-tag: var(--color-palette-cream-50-alpha-10);
+	--color-background-tag: var(--color-palette-parchment-50-alpha-10);
 	--color-background-catalog: var(--color-palette-ink-700);
 	--color-background-elevated: var(--color-palette-ink-700);
 
@@ -23,18 +23,18 @@
 	--color-background-hero-glow: var(--color-palette-wood-800);
 
 	/* Text */
-	--color-text-primary: var(--color-palette-parchment-200);   /* body copy */
-	--color-text-secondary: var(--color-palette-parchment-500); /* alternate / supporting copy */
-	--color-text-tertiary: var(--color-palette-parchment-300);  /* headings */
+	--color-text-primary: var(--color-palette-parchment-400);   /* body copy */
+	--color-text-secondary: var(--color-palette-parchment-700); /* alternate / supporting copy */
+	--color-text-tertiary: var(--color-palette-parchment-600);  /* headings */
 	--color-text-accent: var(--color-palette-amber-500);
-	--color-text-disabled: var(--color-palette-parchment-700);
-	--color-text-muted: var(--color-palette-parchment-600);
+	--color-text-disabled: var(--color-palette-parchment-900);
+	--color-text-muted: var(--color-palette-parchment-800);
 
 	/* Borders */
-	--color-border-primary: var(--color-palette-cream-50-alpha-15);
+	--color-border-primary: var(--color-palette-parchment-50-alpha-15);
 	--color-border-secondary: var(--color-palette-ink-500);
 	--color-border-accent: var(--color-palette-amber-500);
-	--color-border-accent-alt: var(--color-palette-parchment-500);
+	--color-border-accent-alt: var(--color-palette-parchment-700);
 	--color-border-focus-visible: var(--color-palette-amber-300);
 
 	/* Links */
@@ -54,10 +54,10 @@
 
 	/* Buttons - Secondary */
 	--color-button-secondary-background: var(--color-palette-transparent);
-	--color-button-secondary-background-hover: var(--color-palette-parchment-500);
+	--color-button-secondary-background-hover: var(--color-palette-parchment-700);
 	--color-button-secondary-background-active: var(--color-palette-amber-500);
-	--color-button-secondary-border: var(--color-palette-parchment-500);
-	--color-button-secondary-border-hover: var(--color-palette-parchment-500);
+	--color-button-secondary-border: var(--color-palette-parchment-700);
+	--color-button-secondary-border-hover: var(--color-palette-parchment-700);
 	--color-button-secondary-border-active: var(--color-palette-amber-500);
 	--color-button-secondary-text: var(--color-palette-parchment-100);
 	--color-button-secondary-text-hover: var(--color-palette-ink-900);
@@ -70,7 +70,7 @@
 	--color-button-tertiary-border: var(--color-palette-transparent);
 	--color-button-tertiary-border-hover: var(--color-palette-amber-500-alpha-50);
 	--color-button-tertiary-border-active: var(--color-palette-amber-500);
-	--color-button-tertiary-text: var(--color-palette-parchment-200);
+	--color-button-tertiary-text: var(--color-palette-parchment-400);
 	--color-button-tertiary-text-hover: var(--color-palette-amber-300);
 	--color-button-tertiary-text-active: var(--color-palette-amber-500);
 
@@ -92,14 +92,14 @@
 	--color-button-icon-only-border: var(--color-palette-transparent);
 	--color-button-icon-only-border-hover: var(--color-palette-transparent);
 	--color-button-icon-only-border-active: var(--color-palette-transparent);
-	--color-button-icon-only-text: var(--color-palette-parchment-200);
+	--color-button-icon-only-text: var(--color-palette-parchment-400);
 	--color-button-icon-only-text-hover: var(--color-palette-parchment-100);
 	--color-button-icon-only-text-active: var(--color-palette-amber-500);
 
 	/* Forms */
-	--color-form-input-background: var(--color-palette-cream-50-alpha-10);
+	--color-form-input-background: var(--color-palette-parchment-50-alpha-10);
 	--color-form-input-text: var(--color-palette-amber-500);
-	--color-form-input-placeholder: var(--color-palette-parchment-500);
+	--color-form-input-placeholder: var(--color-palette-parchment-700);
 
 	/* Bottle fill — dark icons on bright discs */
 	--color-bottle-fill-text: var(--color-background-primary);
@@ -107,7 +107,7 @@
 	--color-bottle-fill-average: var(--color-palette-amber-500);
 	--color-bottle-fill-low: var(--color-palette-rust-600);
 	--color-bottle-fill-x-low: var(--color-palette-rust-600);
-	--color-bottle-fill-x: var(--color-palette-parchment-200);
+	--color-bottle-fill-x: var(--color-palette-parchment-400);
 
 	/* Quiz feedback */
 	--color-quiz-correct: var(--color-palette-green-400);

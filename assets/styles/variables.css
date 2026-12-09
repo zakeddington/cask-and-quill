@@ -5,23 +5,21 @@
 	--color-palette-white: #ffffff;
 	--color-palette-transparent: transparent;
 
-	/* Cream — near-white off-whites (light theme surfaces) */
-	--color-palette-cream-50: #fdf9ef;
-	--color-palette-cream-50-alpha-05: rgba(253, 249, 239, 0.05);
-	--color-palette-cream-50-alpha-10: rgba(253, 249, 239, 0.1);
-	--color-palette-cream-50-alpha-15: rgba(253, 249, 239, 0.15);
-	--color-palette-cream-50-alpha-50: rgba(253, 249, 239, 0.5);
-	--color-palette-cream-200: #ece8de;
-	--color-palette-cream-300: #e6e2d8;
-	--color-palette-cream-400: #e6ded2;
-
-	/* Parchment — warm tans and taupes (dark theme text) */
+	/* Parchment — near-white off-whites through warm tans and taupes (light theme surfaces, dark theme text) */
+	--color-palette-parchment-50: #fdf9ef;
+	--color-palette-parchment-50-alpha-05: rgba(253, 249, 239, 0.05);
+	--color-palette-parchment-50-alpha-10: rgba(253, 249, 239, 0.1);
+	--color-palette-parchment-50-alpha-15: rgba(253, 249, 239, 0.15);
+	--color-palette-parchment-50-alpha-50: rgba(253, 249, 239, 0.5);
 	--color-palette-parchment-100: #f3ece0;
-	--color-palette-parchment-200: #eadfcc;
-	--color-palette-parchment-300: #e9dbc7;
-	--color-palette-parchment-500: #e6c896;
-	--color-palette-parchment-600: #8a8072;
-	--color-palette-parchment-700: #6e655a;
+	--color-palette-parchment-200: #ece8de;
+	--color-palette-parchment-300: #e6e2d8;
+	--color-palette-parchment-400: #eadfcc;
+	--color-palette-parchment-500: #e6ded2;
+	--color-palette-parchment-600: #e9dbc7;
+	--color-palette-parchment-700: #e6c896;
+	--color-palette-parchment-800: #8a8072;
+	--color-palette-parchment-900: #6e655a;
 
 	/* Ink — warm, charred-oak near-blacks (dark theme surfaces, light theme text) */
 	--color-palette-ink-500: #2a2520;

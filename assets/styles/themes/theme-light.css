@@ -1,14 +1,14 @@
 :root,
 .theme--light {
 	/* Backgrounds */
-	--color-background-primary: var(--color-palette-cream-50);
+	--color-background-primary: var(--color-palette-parchment-50);
 	--color-background-secondary: var(--color-palette-wood-700-alpha-05);
 	--color-background-secondary-alt: var(--color-palette-wood-700-alpha-10);
-	--color-background-tertiary: var(--color-palette-cream-50-alpha-50);
-	--color-background-header: var(--color-palette-cream-200);
+	--color-background-tertiary: var(--color-palette-parchment-50-alpha-50);
+	--color-background-header: var(--color-palette-parchment-200);
 	--color-background-tag: var(--color-palette-wood-700-alpha-10);
-	--color-background-catalog: var(--color-palette-cream-400);
-	--color-background-elevated: var(--color-palette-cream-50); /* modals, dialogs, dropdowns, menus */
+	--color-background-catalog: var(--color-palette-parchment-500);
+	--color-background-elevated: var(--color-palette-parchment-50); /* modals, dialogs, dropdowns, menus */
 
 	/* Overlays & elevation */
 	--color-overlay: rgba(28, 28, 22, 0.78);        /* modal / dialog scrim */
@@ -32,7 +32,7 @@
 
 	/* Borders */
 	--color-border-primary: var(--color-palette-wood-700-alpha-10);
-	--color-border-secondary: var(--color-palette-cream-300);
+	--color-border-secondary: var(--color-palette-parchment-300);
 	--color-border-accent: var(--color-palette-rust-800);
 	--color-border-accent-alt: var(--color-palette-wood-700);
 	--color-border-focus-visible: var(--color-palette-rust-800);
