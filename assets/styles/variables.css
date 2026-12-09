@@ -6,28 +6,18 @@
 	--color-palette-transparent: transparent;
 
 	/* Ink — warm, charred-oak near-blacks (dark theme surfaces, light theme text) */
-	--color-palette-ink-950: #0a0908;  /* dark page */
-	--color-palette-ink-950-alpha-85: rgba(10, 9, 8, 0.85);
-	--color-palette-ink-950-alpha-80: rgba(10, 9, 8, 0.8);
-	--color-palette-ink-950-alpha-75: rgba(10, 9, 8, 0.75);
-	--color-palette-ink-950-alpha-70: rgba(10, 9, 8, 0.7);
-	--color-palette-ink-950-alpha-50: rgba(10, 9, 8, 0.5);
-	--color-palette-ink-950-alpha-25: rgba(10, 9, 8, 0.25);
-	--color-palette-ink-950-alpha-15: rgba(10, 9, 8, 0.15);
-	--color-palette-ink-950-alpha-10: rgba(10, 9, 8, 0.1);
-	--color-palette-ink-950-alpha-05: rgba(10, 9, 8, 0.05);
-	--color-palette-ink-900: #14120f;  /* dark header */
-	--color-palette-ink-850: #1b1815;  /* dark elevated panels */
-	--color-palette-ink-800: #1c1c16;  /* light theme text */
-	--color-palette-ink-700: #2a2520;  /* dark hover fills, hairlines */
+	--color-palette-ink-500: #2a2520;  /* dark hover fills, hairlines */
+	--color-palette-ink-600: #1c1c16;  /* light theme text */
+	--color-palette-ink-700: #1b1815;  /* dark elevated panels */
+	--color-palette-ink-800: #14120f;  /* dark header */
+	--color-palette-ink-900: #0a0908;  /* dark page */
 
 	/* Cream — near-white off-whites (light theme surfaces) */
 	--color-palette-cream-50: #fdf9ef;
-	--color-palette-cream-50-alpha-50: rgba(253, 249, 239, 0.5);
-	--color-palette-cream-50-alpha-35: rgba(253, 249, 239, 0.35);
-	--color-palette-cream-50-alpha-15: rgba(253, 249, 239, 0.15);
-	--color-palette-cream-50-alpha-10: rgba(253, 249, 239, 0.1);
 	--color-palette-cream-50-alpha-05: rgba(253, 249, 239, 0.05);
+	--color-palette-cream-50-alpha-10: rgba(253, 249, 239, 0.1);
+	--color-palette-cream-50-alpha-15: rgba(253, 249, 239, 0.15);
+	--color-palette-cream-50-alpha-50: rgba(253, 249, 239, 0.5);
 	--color-palette-cream-200: #ece8de;
 	--color-palette-cream-300: #e6e2d8;
 	--color-palette-cream-400: #e6ded2;
@@ -48,11 +38,11 @@
 	--color-palette-amber-600: #d4973f;  /* accent theme surface — ink-950 text 7.9:1 */
 
 	/* Brown */
-	--color-palette-brown-800: #351f16;  /* dark theme hero glow */
 	--color-palette-brown-700: #613F28;
-	--color-palette-brown-700-alpha-25: rgba(97, 63, 40, 0.25);
-	--color-palette-brown-700-alpha-10: rgba(97, 63, 40, 0.1);
 	--color-palette-brown-700-alpha-05: rgba(97, 63, 40, 0.05);
+	--color-palette-brown-700-alpha-10: rgba(97, 63, 40, 0.1);
+	--color-palette-brown-700-alpha-25: rgba(97, 63, 40, 0.25);
+	--color-palette-brown-800: #351f16;  /* dark theme hero glow */
 
 	/* Rust — red-browns through burnt orange */
 	--color-palette-rust-300: #e6450f;
@@ -61,8 +51,8 @@
 	--color-palette-rust-600-alpha-15: rgba(185, 55, 12, 0.15);
 	--color-palette-rust-700: #ac2e03;
 	--color-palette-rust-800: #712B13;  /* light theme accent */
-	--color-palette-rust-800-alpha-50: rgba(113, 43, 19, 0.5);
 	--color-palette-rust-800-alpha-10: rgba(113, 43, 19, 0.1);
+	--color-palette-rust-800-alpha-50: rgba(113, 43, 19, 0.5);
 
 	/* Green — status, bottle fill, quiz */
 	--color-palette-green-400: #60953b;

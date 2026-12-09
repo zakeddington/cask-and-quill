@@ -2,14 +2,14 @@
 	color-scheme: dark;
 
 	/* Backgrounds */
-	--color-background-primary: var(--color-palette-ink-950);
+	--color-background-primary: var(--color-palette-ink-900);
 	--color-background-secondary: var(--color-palette-cream-50-alpha-05);
 	--color-background-secondary-alt: var(--color-palette-cream-50-alpha-10);
 	--color-background-tertiary: var(--color-palette-cream-50-alpha-15);
-	--color-background-header: var(--color-palette-ink-900);
+	--color-background-header: var(--color-palette-ink-800);
 	--color-background-tag: var(--color-palette-cream-50-alpha-10);
-	--color-background-catalog: var(--color-palette-ink-850);
-	--color-background-elevated: var(--color-palette-ink-850);
+	--color-background-catalog: var(--color-palette-ink-700);
+	--color-background-elevated: var(--color-palette-ink-700);
 
 	/* Overlays & elevation — shadows read weakly on dark, so they go deeper */
 	--color-overlay: rgba(0, 0, 0, 0.75);
@@ -32,7 +32,7 @@
 
 	/* Borders */
 	--color-border-primary: var(--color-palette-cream-50-alpha-15);
-	--color-border-secondary: var(--color-palette-ink-700);
+	--color-border-secondary: var(--color-palette-ink-500);
 	--color-border-accent: var(--color-palette-amber-500);
 	--color-border-accent-alt: var(--color-palette-parchment-500);
 	--color-border-focus-visible: var(--color-palette-amber-300);
@@ -48,9 +48,9 @@
 	--color-button-primary-border: var(--color-palette-amber-500);
 	--color-button-primary-border-hover: var(--color-palette-amber-600);
 	--color-button-primary-border-active: var(--color-palette-parchment-100);
-	--color-button-primary-text: var(--color-palette-ink-950);
-	--color-button-primary-text-hover: var(--color-palette-ink-950);
-	--color-button-primary-text-active: var(--color-palette-ink-950);
+	--color-button-primary-text: var(--color-palette-ink-900);
+	--color-button-primary-text-hover: var(--color-palette-ink-900);
+	--color-button-primary-text-active: var(--color-palette-ink-900);
 
 	/* Buttons - Secondary */
 	--color-button-secondary-background: var(--color-palette-transparent);
@@ -60,8 +60,8 @@
 	--color-button-secondary-border-hover: var(--color-palette-parchment-500);
 	--color-button-secondary-border-active: var(--color-palette-amber-500);
 	--color-button-secondary-text: var(--color-palette-parchment-100);
-	--color-button-secondary-text-hover: var(--color-palette-ink-950);
-	--color-button-secondary-text-active: var(--color-palette-ink-950);
+	--color-button-secondary-text-hover: var(--color-palette-ink-900);
+	--color-button-secondary-text-active: var(--color-palette-ink-900);
 
 	/* Buttons - Tertiary */
 	--color-button-tertiary-background: var(--color-palette-transparent);
@@ -87,7 +87,7 @@
 
 	/* Buttons - Icon Only */
 	--color-button-icon-only-background: var(--color-palette-transparent);
-	--color-button-icon-only-background-hover: var(--color-palette-ink-700);
+	--color-button-icon-only-background-hover: var(--color-palette-ink-500);
 	--color-button-icon-only-background-active: var(--color-palette-transparent);
 	--color-button-icon-only-border: var(--color-palette-transparent);
 	--color-button-icon-only-border-hover: var(--color-palette-transparent);
@@ -116,7 +116,7 @@
 	--color-quiz-incorrect: var(--color-palette-rust-600);
 	--color-quiz-incorrect-background: var(--color-palette-rust-600-alpha-15);
 	--color-quiz-incorrect-text: var(--color-palette-rust-300);
-	--color-quiz-key-text: var(--color-palette-ink-950);
+	--color-quiz-key-text: var(--color-palette-ink-900);
 
 
 	background-color: var(--color-background-primary);
