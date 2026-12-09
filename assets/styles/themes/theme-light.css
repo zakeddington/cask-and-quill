@@ -1,13 +1,13 @@
 :root,
 .theme--light {
 	/* Backgrounds */
-	--color-background-primary: var(--color-palette-parchment-50);
+	--color-background-primary: var(--color-palette-parchment-100);
 	--color-background-secondary: var(--color-palette-wood-700-alpha-05);
 	--color-background-secondary-alt: var(--color-palette-wood-700-alpha-10);
-	--color-background-tertiary: var(--color-palette-parchment-50-alpha-50);
-	--color-background-header: var(--color-palette-parchment-100);
+	--color-background-tertiary: var(--color-palette-parchment-100-alpha-50);
+	--color-background-header: var(--color-palette-parchment-200);
 	--color-background-tag: var(--color-palette-wood-700-alpha-10);
-	--color-background-elevated: var(--color-palette-parchment-50); /* modals, dialogs, dropdowns, menus */
+	--color-background-elevated: var(--color-palette-parchment-100); /* modals, dialogs, dropdowns, menus */
 
 	/* Overlays & elevation */
 	--color-overlay: rgba(28, 28, 22, 0.78);        /* modal / dialog scrim */

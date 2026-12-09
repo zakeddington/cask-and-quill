@@ -1,7 +1,7 @@
 .theme--region {
 	--color-background-primary: var(--color-palette-rust-800);
-	--color-border-primary: var(--color-palette-parchment-50-alpha-50);
-	--color-text-primary: var(--color-palette-parchment-50);
+	--color-border-primary: var(--color-palette-parchment-100-alpha-50);
+	--color-text-primary: var(--color-palette-parchment-100);
 	--color-text-secondary: var(--color-palette-white);
 	--color-text-tertiary: var(--color-palette-white);
 	--color-text-accent: var(--color-palette-white);
