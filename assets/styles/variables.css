@@ -5,13 +5,6 @@
 	--color-palette-white: #ffffff;
 	--color-palette-transparent: transparent;
 
-	/* Ink — warm, charred-oak near-blacks (dark theme surfaces, light theme text) */
-	--color-palette-ink-500: #2a2520;  /* dark hover fills, hairlines */
-	--color-palette-ink-600: #1c1c16;  /* light theme text */
-	--color-palette-ink-700: #1b1815;  /* dark elevated panels */
-	--color-palette-ink-800: #14120f;  /* dark header */
-	--color-palette-ink-900: #0a0908;  /* dark page */
-
 	/* Cream — near-white off-whites (light theme surfaces) */
 	--color-palette-cream-50: #fdf9ef;
 	--color-palette-cream-50-alpha-05: rgba(253, 249, 239, 0.05);
@@ -22,27 +15,27 @@
 	--color-palette-cream-300: #e6e2d8;
 	--color-palette-cream-400: #e6ded2;
 
-	/* Parchment — warm tans and taupes (dark theme text); contrast on ink-950 / ink-850 */
-	--color-palette-parchment-100: #f3ece0;  /* button fills */
-	--color-palette-parchment-200: #eadfcc;  /* body text      — 15.1 / 13.4 */
-	--color-palette-parchment-300: #e9dbc7;  /* headings       — 14.6 / 13.0 */
-	--color-palette-parchment-500: #e6c896;  /* secondary text — 12.4 / 11.0 */
-	--color-palette-parchment-600: #8a8072;  /* muted          —  5.1 /  4.6 */
-	--color-palette-parchment-700: #6e655a;  /* disabled       —  3.5 /  3.1 */
+	/* Parchment — warm tans and taupes (dark theme text) */
+	--color-palette-parchment-100: #f3ece0;
+	--color-palette-parchment-200: #eadfcc;
+	--color-palette-parchment-300: #e9dbc7;
+	--color-palette-parchment-500: #e6c896;
+	--color-palette-parchment-600: #8a8072;
+	--color-palette-parchment-700: #6e655a;
 
-	/* Amber — whiskey in the glass (dark and accent theme accents) */
-	--color-palette-amber-300: #f2c27f;
-	--color-palette-amber-400: #fba51a;
-	--color-palette-amber-500: #e3a857;
-	--color-palette-amber-500-alpha-50: rgba(227, 168, 87, 0.5);
-	--color-palette-amber-600: #d4973f;  /* accent theme surface — ink-950 text 7.9:1 */
+	/* Ink — warm, charred-oak near-blacks (dark theme surfaces, light theme text) */
+	--color-palette-ink-500: #2a2520;
+	--color-palette-ink-600: #1c1c16;
+	--color-palette-ink-700: #1b1815;
+	--color-palette-ink-800: #14120f;
+	--color-palette-ink-900: #0a0908;
 
-	/* Brown */
-	--color-palette-brown-700: #613F28;
-	--color-palette-brown-700-alpha-05: rgba(97, 63, 40, 0.05);
-	--color-palette-brown-700-alpha-10: rgba(97, 63, 40, 0.1);
-	--color-palette-brown-700-alpha-25: rgba(97, 63, 40, 0.25);
-	--color-palette-brown-800: #351f16;  /* dark theme hero glow */
+	/* Wood - browns */
+	--color-palette-wood-700: #613F28;
+	--color-palette-wood-700-alpha-05: rgba(97, 63, 40, 0.05);
+	--color-palette-wood-700-alpha-10: rgba(97, 63, 40, 0.1);
+	--color-palette-wood-700-alpha-25: rgba(97, 63, 40, 0.25);
+	--color-palette-wood-800: #351f16; /* dark theme hero glow */
 
 	/* Rust — red-browns through burnt orange */
 	--color-palette-rust-300: #e6450f;
@@ -50,9 +43,16 @@
 	--color-palette-rust-600: #b9370c;
 	--color-palette-rust-600-alpha-15: rgba(185, 55, 12, 0.15);
 	--color-palette-rust-700: #ac2e03;
-	--color-palette-rust-800: #712B13;  /* light theme accent */
+	--color-palette-rust-800: #712B13; /* light theme accent */
 	--color-palette-rust-800-alpha-10: rgba(113, 43, 19, 0.1);
 	--color-palette-rust-800-alpha-50: rgba(113, 43, 19, 0.5);
+
+	/* Amber — whiskey in the glass (dark theme accent, ctas, etc) */
+	--color-palette-amber-300: #f2c27f;
+	--color-palette-amber-400: #fba51a;
+	--color-palette-amber-500: #e3a857;
+	--color-palette-amber-500-alpha-50: rgba(227, 168, 87, 0.5);
+	--color-palette-amber-600: #d4973f;
 
 	/* Green — status, bottle fill, quiz */
 	--color-palette-green-400: #60953b;

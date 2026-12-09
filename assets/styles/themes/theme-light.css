@@ -2,11 +2,11 @@
 .theme--light {
 	/* Backgrounds */
 	--color-background-primary: var(--color-palette-cream-50);
-	--color-background-secondary: var(--color-palette-brown-700-alpha-05);
-	--color-background-secondary-alt: var(--color-palette-brown-700-alpha-10);
+	--color-background-secondary: var(--color-palette-wood-700-alpha-05);
+	--color-background-secondary-alt: var(--color-palette-wood-700-alpha-10);
 	--color-background-tertiary: var(--color-palette-cream-50-alpha-50);
 	--color-background-header: var(--color-palette-cream-200);
-	--color-background-tag: var(--color-palette-brown-700-alpha-10);
+	--color-background-tag: var(--color-palette-wood-700-alpha-10);
 	--color-background-catalog: var(--color-palette-cream-400);
 	--color-background-elevated: var(--color-palette-cream-50); /* modals, dialogs, dropdowns, menus */
 
@@ -24,17 +24,17 @@
 
 	/* Text */
 	--color-text-primary: var(--color-palette-ink-600);   /* body copy */
-	--color-text-secondary: var(--color-palette-brown-700); /* alternate / supporting copy */
+	--color-text-secondary: var(--color-palette-wood-700); /* alternate / supporting copy */
 	--color-text-tertiary: var(--color-palette-ink-600);  /* headings */
 	--color-text-accent: var(--color-palette-rust-800);
 	--color-text-disabled: var(--color-palette-rust-800-alpha-10);
-	--color-text-muted: var(--color-palette-brown-700-alpha-25);
+	--color-text-muted: var(--color-palette-wood-700-alpha-25);
 
 	/* Borders */
-	--color-border-primary: var(--color-palette-brown-700-alpha-10);
+	--color-border-primary: var(--color-palette-wood-700-alpha-10);
 	--color-border-secondary: var(--color-palette-cream-300);
 	--color-border-accent: var(--color-palette-rust-800);
-	--color-border-accent-alt: var(--color-palette-brown-700);
+	--color-border-accent-alt: var(--color-palette-wood-700);
 	--color-border-focus-visible: var(--color-palette-rust-800);
 
 	/* Links */
@@ -70,7 +70,7 @@
 	--color-button-tertiary-border: var(--color-palette-transparent);
 	--color-button-tertiary-border-hover: var(--color-palette-rust-800-alpha-50);
 	--color-button-tertiary-border-active: var(--color-palette-rust-800);
-	--color-button-tertiary-text: var(--color-palette-brown-700);
+	--color-button-tertiary-text: var(--color-palette-wood-700);
 	--color-button-tertiary-text-hover: var(--color-palette-rust-800);
 	--color-button-tertiary-text-active: var(--color-palette-rust-800);
 
@@ -87,19 +87,19 @@
 
 	/* Buttons - Icon Only */
 	--color-button-icon-only-background: var(--color-palette-transparent);
-	--color-button-icon-only-background-hover: var(--color-palette-brown-700);
+	--color-button-icon-only-background-hover: var(--color-palette-wood-700);
 	--color-button-icon-only-background-active: var(--color-palette-transparent);
 	--color-button-icon-only-border: var(--color-palette-transparent);
 	--color-button-icon-only-border-hover: var(--color-palette-transparent);
 	--color-button-icon-only-border-active: var(--color-palette-transparent);
-	--color-button-icon-only-text: var(--color-palette-brown-700);
+	--color-button-icon-only-text: var(--color-palette-wood-700);
 	--color-button-icon-only-text-hover: var(--color-palette-white);
 	--color-button-icon-only-text-active: var(--color-palette-rust-800);
 
 	/* Forms */
-	--color-form-input-background: var(--color-palette-brown-700-alpha-10);
+	--color-form-input-background: var(--color-palette-wood-700-alpha-10);
 	--color-form-input-text: var(--color-palette-rust-800);
-	--color-form-input-placeholder: var(--color-palette-brown-700);
+	--color-form-input-placeholder: var(--color-palette-wood-700);
 
 	/* Bottle fill */
 	--color-bottle-fill-text: var(--color-background-primary);

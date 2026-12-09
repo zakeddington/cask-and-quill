@@ -2,7 +2,7 @@
 	color-scheme: dark;
 
 	/* Backgrounds */
-	--color-background-primary: var(--color-palette-brown-800);
+	--color-background-primary: var(--color-palette-wood-800);
 	--color-background-secondary: var(--color-palette-cream-50-alpha-05);
 	--color-background-secondary-alt: var(--color-palette-cream-50-alpha-10);
 	--color-background-tertiary: var(--color-palette-cream-50-alpha-15);
@@ -20,7 +20,7 @@
 
 	/* Media */
 	--image-blend-mode: normal;
-	--color-background-hero-glow: var(--color-palette-brown-800);
+	--color-background-hero-glow: var(--color-palette-wood-800);
 
 	/* Text */
 	--color-text-primary: var(--color-palette-parchment-200);   /* body copy */
