@@ -12,8 +12,6 @@
 	--color-background-elevated: var(--color-palette-ink-700);
 
 	/* Overlays & elevation — shadows read weakly on dark, so they go deeper */
-	--color-overlay: rgba(0, 0, 0, 0.75);
-	--color-overlay-subtle: rgba(0, 0, 0, 0.6);
 	--shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.4);
 	--shadow-md: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.5);
 	--shadow-lg: 0 1.5rem 4rem rgba(0, 0, 0, 0.6);

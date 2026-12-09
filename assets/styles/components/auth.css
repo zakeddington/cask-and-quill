@@ -54,7 +54,7 @@
 	width: calc(100% - 2rem);
 
 	&::backdrop {
-		background-color: var(--color-overlay, rgba(28, 28, 22, 0.78));
+		background-color: var(--color-overlay);
 	}
 }
 

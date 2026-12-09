@@ -10,8 +10,6 @@
 	--color-background-elevated: var(--color-palette-parchment-100); /* modals, dialogs, dropdowns, menus */
 
 	/* Overlays & elevation */
-	--color-overlay: rgba(28, 28, 22, 0.78);        /* modal / dialog scrim */
-	--color-overlay-subtle: rgba(28, 28, 22, 0.6);  /* drawer scrim */
 	--shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.08);
 	--shadow-md: 0 0.5rem 1.5rem rgba(28, 28, 22, 0.2);
 	--shadow-lg: 0 1.5rem 4rem rgba(28, 28, 22, 0.25);

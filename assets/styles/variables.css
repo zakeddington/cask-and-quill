@@ -53,6 +53,9 @@
 	--color-palette-green-400-alpha-15: rgba(96, 149, 59, 0.15);
 	--color-palette-green-600: #22702a;
 
+
+	/* Global Tokens */
+	/* ----------------------------------------------------------------------------------- */
 	/* Flavor Colors */
 	--color-theme-fruity: #d60127;
 	--color-theme-floral: #9f5db3;
@@ -80,6 +83,8 @@
 	--color-theme-denmark: #211e1a;
 
 	--flavor-color-base: #cc0000;
+
+	--color-overlay: rgba(0, 0, 0, 0.6);
 }
 
 /* Layout Grid */
