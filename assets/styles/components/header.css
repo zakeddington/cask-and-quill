@@ -1,6 +1,6 @@
 .header {
 	background-color: var(--color-background-header);
-	border-bottom: 2px solid var(--color-border-secondary);
+	border-bottom: 2px solid var(--color-border-primary);
 	height: var(--layout-header-height);
 	left: 0;
 	position: fixed;

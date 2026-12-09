@@ -5,9 +5,8 @@
 	--color-background-secondary: var(--color-palette-wood-700-alpha-05);
 	--color-background-secondary-alt: var(--color-palette-wood-700-alpha-10);
 	--color-background-tertiary: var(--color-palette-parchment-50-alpha-50);
-	--color-background-header: var(--color-palette-parchment-200);
+	--color-background-header: var(--color-palette-parchment-100);
 	--color-background-tag: var(--color-palette-wood-700-alpha-10);
-	--color-background-catalog: var(--color-palette-parchment-500);
 	--color-background-elevated: var(--color-palette-parchment-50); /* modals, dialogs, dropdowns, menus */
 
 	/* Overlays & elevation */
@@ -32,7 +31,6 @@
 
 	/* Borders */
 	--color-border-primary: var(--color-palette-wood-700-alpha-10);
-	--color-border-secondary: var(--color-palette-parchment-300);
 	--color-border-accent: var(--color-palette-rust-800);
 	--color-border-accent-alt: var(--color-palette-wood-700);
 	--color-border-focus-visible: var(--color-palette-rust-800);

@@ -163,7 +163,7 @@ button,
 	&:active,
 	&.is-active,
 	&[aria-pressed="true"] {
-		background-color: var(--color-button-icon-only-background);
+		background-color: var(--color-button-icon-only-background-active);
 		border-color: var(--color-button-icon-only-border-active);
 		color: var(--color-button-icon-only-text-active);
 	}
