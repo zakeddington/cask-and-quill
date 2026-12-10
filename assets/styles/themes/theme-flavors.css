@@ -1,51 +1,51 @@
 /*
  * Flavor family color themes.
- * Set --flavor-color-base to any valid CSS color — hex, rgb, oklch, etc.
+ * Set --color-flavor-base to any valid CSS color — hex, rgb, oklch, etc.
  * All shades in the family tree are derived from this single value.
  * Structural scales (lightness, chroma multipliers) live in variables.css.
  */
 
 .theme--flavor-fruity {
-	--flavor-color-base: var(--color-theme-fruity);
+	--color-flavor-base: var(--color-flavor-fruity);
 }
 
 .theme--flavor-floral {
-	--flavor-color-base: var(--color-theme-floral);
+	--color-flavor-base: var(--color-flavor-floral);
 }
 
 .theme--flavor-herbal {
-	--flavor-color-base: var(--color-theme-herbal);
+	--color-flavor-base: var(--color-flavor-herbal);
 }
 
 .theme--flavor-vegetal {
-	--flavor-color-base: var(--color-theme-vegetal);
+	--color-flavor-base: var(--color-flavor-vegetal);
 }
 
 .theme--flavor-sweet {
-	--flavor-color-base: var(--color-theme-sweet);
+	--color-flavor-base: var(--color-flavor-sweet);
 }
 
 .theme--flavor-cereal-grainy {
-	--flavor-color-base: var(--color-theme-cereal-grain);
+	--color-flavor-base: var(--color-flavor-cereal-grain);
 }
 
 .theme--flavor-woody {
-	--flavor-color-base: var(--color-theme-woody);
+	--color-flavor-base: var(--color-flavor-woody);
 }
 
 .theme--flavor-earthy {
-	--flavor-color-base: var(--color-theme-earthy);
+	--color-flavor-base: var(--color-flavor-earthy);
 }
 
 .theme--flavor-smoky-peaty {
-	--flavor-color-base: var(--color-theme-smoky-peaty);
+	--color-flavor-base: var(--color-flavor-smoky-peaty);
 }
 
 .theme--flavor-spicy {
-	--flavor-color-base: var(--color-theme-spicy);
+	--color-flavor-base: var(--color-flavor-spicy);
 }
 
 .theme--flavor-sulphury-feinty {
-	--flavor-color-base: var(--color-theme-sulphury-feinty);
+	--color-flavor-base: var(--color-flavor-sulphury-feinty);
 }
 

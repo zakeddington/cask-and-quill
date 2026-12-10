@@ -13,45 +13,45 @@
 }
 
 .theme--region-scotland {
-	--color-background-primary: var(--color-theme-scotland);
+	--color-background-primary: var(--color-region-scotland);
 }
 
 .theme--region-ireland {
-	--color-background-primary: var(--color-theme-ireland);
+	--color-background-primary: var(--color-region-ireland);
 }
 
 .theme--region-usa {
-	--color-background-primary: var(--color-theme-us);
+	--color-background-primary: var(--color-region-usa);
 }
 
 .theme--region-japan {
-	--color-background-primary: var(--color-theme-japan);
+	--color-background-primary: var(--color-region-japan);
 }
 
 .theme--region-canada {
-	--color-background-primary: var(--color-theme-canada);
+	--color-background-primary: var(--color-region-canada);
 }
 
 .theme--region-india {
-	--color-background-primary: var(--color-theme-india);
+	--color-background-primary: var(--color-region-india);
 }
 
 .theme--region-taiwan {
-	--color-background-primary: var(--color-theme-taiwan);
+	--color-background-primary: var(--color-region-taiwan);
 }
 
 .theme--region-australia {
-	--color-background-primary: var(--color-theme-australia);
+	--color-background-primary: var(--color-region-australia);
 }
 
 .theme--region-new-zealand {
-	--color-background-primary: var(--color-theme-new-zealand);
+	--color-background-primary: var(--color-region-new-zealand);
 }
 
 .theme--region-european-union {
-	--color-background-primary: var(--color-theme-european-union);
+	--color-background-primary: var(--color-region-european-union);
 }
 
 .theme--region-denmark {
-	--color-background-primary: var(--color-theme-denmark);
+	--color-background-primary: var(--color-region-denmark);
 }
