@@ -96,16 +96,16 @@
 
 	/* Bottle fill */
 	--color-bottle-fill-text: var(--color-background-primary);
-	--color-bottle-fill-plenty: var(--color-palette-green-400);
+	--color-bottle-fill-plenty: var(--color-palette-grass-400);
 	--color-bottle-fill-average: var(--color-palette-amber-400);
 	--color-bottle-fill-low: var(--color-palette-rust-600);
 	--color-bottle-fill-x-low: var(--color-palette-rust-600);
 	--color-bottle-fill-x: var(--color-palette-ink-600);
 
 	/* Quiz feedback */
-	--color-quiz-correct: var(--color-palette-green-400);
-	--color-quiz-correct-background: var(--color-palette-green-400-alpha-15);
-	--color-quiz-correct-text: var(--color-palette-green-600);
+	--color-quiz-correct: var(--color-palette-grass-400);
+	--color-quiz-correct-background: var(--color-palette-grass-400-alpha-15);
+	--color-quiz-correct-text: var(--color-palette-grass-600);
 	--color-quiz-incorrect: var(--color-palette-rust-600);
 	--color-quiz-incorrect-background: var(--color-palette-rust-600-alpha-15);
 	--color-quiz-incorrect-text: var(--color-palette-rust-700);

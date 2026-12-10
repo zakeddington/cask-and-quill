@@ -49,10 +49,10 @@
 	--color-palette-amber-500-alpha-50: rgba(227, 168, 87, 0.5);
 	--color-palette-amber-600: #d4973f;
 
-	/* Green — status, bottle fill, quiz */
-	--color-palette-green-400: #60953b;
-	--color-palette-green-400-alpha-15: rgba(96, 149, 59, 0.15);
-	--color-palette-green-600: #22702a;
+	/* Grass — greens for bottle fill and quiz */
+	--color-palette-grass-400: #60953b;
+	--color-palette-grass-400-alpha-15: rgba(96, 149, 59, 0.15);
+	--color-palette-grass-600: #22702a;
 
 
 	/* Global Tokens */
