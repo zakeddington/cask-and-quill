@@ -7,17 +7,15 @@
 	--color-background-tertiary: var(--color-palette-parchment-100-alpha-50);
 	--color-background-header: var(--color-palette-parchment-200);
 	--color-background-tag: var(--color-palette-wood-700-alpha-10);
-	--color-background-elevated: var(--color-palette-parchment-100); /* modals, dialogs, dropdowns, menus */
 
-	/* Overlays & elevation */
-	--shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.08);
-	--shadow-md: 0 0.5rem 1.5rem rgba(28, 28, 22, 0.2);
-	--shadow-lg: 0 1.5rem 4rem rgba(28, 28, 22, 0.25);
+	/* Modals, dialogs, dropdowns */
+	--color-background-elevated: var(--color-palette-parchment-100);
+	--color-background-overlay: color-mix(in srgb, var(--color-palette-black) 60%, transparent);
+	--shadow: 0 0.5rem 1.5rem color-mix(in srgb, var(--color-palette-black) 20%, transparent);
 
-	/* Media — multiply knocks out white image backgrounds on light pages,
-	   but would crush images to black on dark ones */
+	/* Media */
 	--image-blend-mode: multiply;
-	--color-background-hero-glow: var(--color-palette-transparent); /* glow is dark-theme only */
+	--color-background-hero-glow: var(--color-palette-transparent);
 
 	/* Text */
 	--color-text-primary: var(--color-palette-ink-600);   /* body copy, headings */

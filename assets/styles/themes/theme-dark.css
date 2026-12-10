@@ -9,12 +9,11 @@
 	--color-background-tertiary: var(--color-palette-parchment-100-alpha-15);
 	--color-background-header: var(--color-palette-ink-800);
 	--color-background-tag: var(--color-palette-parchment-100-alpha-10);
-	--color-background-elevated: var(--color-palette-ink-700);
 
-	/* Overlays & elevation — shadows read weakly on dark, so they go deeper */
-	--shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.4);
-	--shadow-md: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.5);
-	--shadow-lg: 0 1.5rem 4rem rgba(0, 0, 0, 0.6);
+	/* Modals, dialogs, dropdowns */
+	--color-background-elevated: var(--color-palette-ink-700);
+	--color-background-overlay: color-mix(in srgb, var(--color-palette-black) 60%, transparent);
+	--shadow: 0 0.5rem 1.5rem color-mix(in srgb, var(--color-palette-black) 50%, transparent);
 
 	/* Media */
 	--image-blend-mode: normal;

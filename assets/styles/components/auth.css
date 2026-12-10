@@ -12,7 +12,7 @@
 .auth__menu {
 	background-color: var(--color-background-elevated);
 	border: 2px solid var(--color-border-accent);
-	box-shadow: var(--shadow-md);
+	box-shadow: var(--shadow);
 	min-width: 10rem;
 	padding: 0;
 	position: absolute;
@@ -47,14 +47,14 @@
 .auth__dialog {
 	background-color: var(--color-background-elevated);
 	border: 2px solid var(--color-border-accent);
-	box-shadow: var(--shadow-lg);
+	box-shadow: var(--shadow);
 	margin: auto;
 	max-width: 26rem;
 	padding: 0;
 	width: calc(100% - 2rem);
 
 	&::backdrop {
-		background-color: var(--color-overlay);
+		background-color: var(--color-background-overlay);
 	}
 }
 

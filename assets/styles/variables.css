@@ -2,7 +2,8 @@
 /* ----------------------------------------------------------------------------------- */
 :root {
 	/* Base */
-	--color-palette-white: #ffffff;
+	--color-palette-white: #fff;
+	--color-palette-black: #000;
 	--color-palette-transparent: transparent;
 
 	/* Parchment — near-white off-whites through warm tans and taupes (light theme surfaces, dark theme text) */
@@ -65,7 +66,7 @@
 	--color-theme-cereal-grain: #c69509;
 	--color-theme-woody: #75491f;
 	--color-theme-earthy: #bd4811;
-	--color-theme-smoky-peaty: #333333;
+	--color-theme-smoky-peaty: #333;
 	--color-theme-spicy: #d03f22;
 	--color-theme-sulphury-feinty: #3088a5;
 
@@ -82,9 +83,7 @@
 	--color-theme-european-union: #6d5b51;
 	--color-theme-denmark: #211e1a;
 
-	--flavor-color-base: #cc0000;
-
-	--color-overlay: rgba(0, 0, 0, 0.6);
+	--flavor-color-base: #c00;
 }
 
 /* Layout Grid */

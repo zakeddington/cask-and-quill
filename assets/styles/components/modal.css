@@ -21,7 +21,7 @@
 }
 
 .modal__overlay {
-	background-color: var(--color-overlay);
+	background-color: var(--color-background-overlay);
 	border: 0;
 	inset: 0;
 	position: absolute;
@@ -30,7 +30,7 @@
 .modal__panel {
 	background-color: var(--color-background-elevated);
 	border: 2px solid var(--color-border-accent);
-	box-shadow: var(--shadow-lg);
+	box-shadow: var(--shadow);
 	display: flex;
 	flex-direction: column;
 	max-height: 90dvh;

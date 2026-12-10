@@ -6,7 +6,7 @@
 .theme-switcher__menu {
 	background-color: var(--color-background-elevated);
 	border: 2px solid var(--color-border-accent);
-	box-shadow: var(--shadow-md);
+	box-shadow: var(--shadow);
 	min-width: 10rem;
 	padding: 0;
 	position: absolute;
