@@ -184,6 +184,7 @@ export class ModalEditCatalog extends BaseModal {
 			<fieldset class="modal__fieldset catalog-form__journal-fieldset">
 				<legend>Tasting Journal</legend>
 				<button class="catalog-form__journal-btn button button--icon-only" type="button" aria-controls="journal-drawer" aria-expanded="false" aria-label="Open journal notes">
+					Journal Notes
 					<svg class="svg-icon" aria-hidden="true" focusable="false"><use href="${SPRITE_URL}#icon-notebook"></use></svg>
 				</button>
 				<div class="catalog-form__stack">

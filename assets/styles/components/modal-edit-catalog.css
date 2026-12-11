@@ -117,7 +117,6 @@
 }
 
 .catalog-form__journal-btn {
-	position: absolute;
-	right: 0;
-	top: -4rem;
+	display: flex;
+	justify-self: flex-end;
 }

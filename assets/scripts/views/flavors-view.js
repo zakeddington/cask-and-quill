@@ -1,6 +1,7 @@
 import { fetchFlavorFamilies, updateFlavorFamily, deleteFlavorFamily } from '../api/supabase.js';
 import { ModalEditFlavor } from '../components/modal-edit-flavor.js';
 import { CustomDropdown } from '../components/custom-dropdown.js';
+import { JournalDrawer } from '../components/drawer-journal.js';
 import { SPRITE_URL } from '../config/constants.js';
 import { AUTH_CHANGE } from '../config/events.js';
 import { UrlState } from '../utils/url-state.js';
@@ -24,6 +25,7 @@ export class FlavorsView {
 			familySelect: elContainer.querySelector('#flavors-family'),
 			clearAllBtn: elContainer.querySelector('#flavors-clear-all'),
 			modalRoot: elContainer.querySelector('#flavor-modal-root'),
+			journalDrawerTrigger: elContainer.querySelector('.page-controls__journal-btn'),
 		};
 
 		this.state = {
@@ -51,6 +53,7 @@ export class FlavorsView {
 
 	async init() {
 		this.initModalEditFlavor();
+		this.initJournalDrawer();
 
 		const loaded = await this.fetchFlavorData();
 		if (!loaded) return;
@@ -110,6 +113,12 @@ export class FlavorsView {
 				onSave: family => this.onSave(family),
 				onDelete: id => this.onDelete(id)
 			});
+		}
+	}
+
+	initJournalDrawer() {
+		if (this.el.journalDrawerTrigger) {
+			new JournalDrawer(this.el.journalDrawerTrigger, { isAdmin: this.state.isAdmin });
 		}
 	}
 
