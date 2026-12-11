@@ -15,8 +15,8 @@
 	--color-background-overlay: color-mix(in srgb, var(--color-palette-black) 60%, transparent);
 	--shadow: 0 0.5rem 1.5rem color-mix(in srgb, var(--color-palette-black) 50%, transparent);
 
-	/* Media */
-	--color-background-hero-glow: var(--color-palette-wood-800);
+	/* Gradient */
+	--color-background-gradient: var(--color-palette-wood-800);
 
 	/* Text */
 	--color-text-primary: var(--color-palette-parchment-300);   /* body copy, headings */
