@@ -145,18 +145,15 @@ export class RegionsView {
 	renderRegion(region) {
 		return `
 			<section class="region" id="${this.getRegionId(region)}">
-				<div class="region__header grid grid--align-center theme--${this.getRegionId(region)}">
-					<div class="grid__col--12-md grid__col--3-lg">
+				<div class="region__header theme--${this.getRegionId(region)}">
+					<div class="region__title">
+						<h2 class="region__title-name">${escapeHtml(region.name)}</h2>
+						${this.renderKeyRegulationsSummary(region.keyRegulationsSummary)}
+					</div>
+					<div class="region__bottle-container">
 						${this.renderBottleImage(region.bottleImage, region.name)}
 					</div>
-
-					<div class="region__header-content grid__col--12-md grid__col--9-lg">
-						<div class="region__title">
-							<h2 class="region__title-name">${escapeHtml(region.name)}</h2>
-							${this.renderKeyRegulationsSummary(region.keyRegulationsSummary)}
-						</div>
-						${this.renderLegalFramework(region)}
-					</div>
+					${this.renderLegalFramework(region)}
 				</div>
 
 				${this.renderVarieties(region)}
@@ -204,7 +201,7 @@ export class RegionsView {
 	renderVarieties(region) {
 		return `
 			<div class="region-varieties">
-				<h3 class="text-heading-md font-sans-serif tracking-wide uppercase line-height-normal">${escapeHtml(region.name)} Varieties</h3>
+				<h3 class="region-varieties__title text-heading-md font-sans-serif tracking-wide uppercase line-height-normal">${escapeHtml(region.name)} Varieties</h3>
 				<div class="region-varieties__list">
 					${region.varieties.map(variety => this.renderVariety(variety)).join('')}
 				</div>
@@ -236,7 +233,7 @@ export class RegionsView {
 
 		return `
 			<div class="sub-regions">
-				<h3 class="text-heading-md font-sans-serif tracking-wide uppercase line-height-normal">${escapeHtml(region.name)} Regions</h3>
+				<h3 class="sub-regions__title text-heading-md font-sans-serif tracking-wide uppercase line-height-normal">${escapeHtml(region.name)} Regions</h3>
 				<div class="sub-regions__map-container grid grid--align-center">
 					<div
 						class="sub-regions__map grid__col--12-md grid__col--6-lg"

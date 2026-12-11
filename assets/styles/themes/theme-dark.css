@@ -16,7 +16,6 @@
 	--shadow: 0 0.5rem 1.5rem color-mix(in srgb, var(--color-palette-black) 50%, transparent);
 
 	/* Media */
-	--image-blend-mode: normal;
 	--color-background-hero-glow: var(--color-palette-wood-800);
 
 	/* Text */

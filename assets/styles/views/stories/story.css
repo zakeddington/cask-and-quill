@@ -50,6 +50,5 @@
 
 .story__image {
 	margin: auto;
-	mix-blend-mode: var(--image-blend-mode);
 	width: 400px;
 }

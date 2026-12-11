@@ -17,6 +17,11 @@
 	padding-top: 1rem;
 	scroll-margin-top: var(--layout-scroll-header-offset);
 
+	@media (max-width: 767px) {
+		margin-left: calc(var(--layout-inline-padding) * -1);
+		width: calc(var(--layout-inline-padding) * 2 + 100%);
+	}
+
 	@media (min-width: 768px) {
 		padding-top: 0;
 	}
@@ -26,8 +31,15 @@
 	}
 }
 
-.theme--dark .region__header {
-	background: radial-gradient(at bottom left, var(--color-background-primary) 0%, transparent 70%);
+.region__header {
+	@media (min-width: 1024px) {
+		align-items: center;
+		background: radial-gradient(at bottom left, var(--color-background-primary) 0%, transparent 70%);
+		display: grid;
+		grid-column-gap: var(--grid-gap);
+		grid-row-gap: 1.5rem;
+		grid-template-columns: var(--grid-template-columns);
+	}
 }
 
 /* Container for title, description & legal content */
@@ -43,6 +55,23 @@
 	display: flex;
 	flex-direction: column;
 	gap: 0.5rem;
+	margin: 0 0 1.5rem 1.5rem;
+
+	@media (min-width: 1024px) {
+		grid-column-start: 4;
+		grid-column-end: 12;
+		grid-row-start: 1;
+		margin: 0;
+	}
+}
+
+.region__bottle-container {
+	@media (min-width: 1024px) {
+		grid-column-start: 1;
+		grid-column-end: 4;
+		grid-row-start: 1;
+		grid-row-end: 4;
+	}
 }
 
 .region__title-name {
@@ -67,12 +96,13 @@
 	margin: 0;
 }
 
-@media (min-width: 768px) {
+@media (min-width: 1024px) {
 	.region__description {
 		align-items: center;
 		flex-direction: row;
 		flex-wrap: wrap;
 		gap: 0.5rem;
+		padding-left: 0;
 	}
 
 	.region__description-item + .region__description-item {
@@ -88,9 +118,14 @@
 
 /* Legal info block */
 .region-legal {
-	display: flex;
-	flex-direction: column;
 	padding: 1.5rem;
+
+	@media (min-width: 1024px) {
+		grid-column-start: 4;
+		grid-column-end: 12;
+		grid-row-start: 2;
+		grid-row-end: 4;
+	}
 
 	.list-reset {
 		display: flex;
@@ -116,6 +151,13 @@
 	padding: 1rem 0;
 }
 
+.region__bottle-container {
+	@media (max-width: 1023px) {
+		background: radial-gradient(at bottom left, var(--color-background-primary) 0%, transparent 70%);
+		padding: 3rem 1.5rem 1.5rem;
+	}
+}
+
 .region__bottle {
 	display: block;
 	height: auto;
@@ -123,7 +165,6 @@
 	margin-right: auto;
 	max-height: 35dvh;
 	max-width: 70%;
-	mix-blend-mode: var(--image-blend-mode);
 	object-fit: contain;
 	transition: transform 0.5s ease;
 	width: 100%;

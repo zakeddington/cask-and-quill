@@ -1,3 +1,7 @@
+.region-varieties__title {
+	margin-left: 1.5rem;
+}
+
 .region-varieties__list > :nth-child(odd) {
 	background-color: var(--color-background-secondary);
 }

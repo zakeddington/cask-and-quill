@@ -205,10 +205,6 @@
 	display: block;
 	height: 80px;
 	object-fit: contain;
-
-	[aria-expanded="true"] & {
-		mix-blend-mode: var(--image-blend-mode);
-	}
 }
 
 /* Fill icon */

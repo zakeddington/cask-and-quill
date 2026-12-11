@@ -128,7 +128,6 @@
 
 .flavor-family__img {
 	display: block;
-	mix-blend-mode: var(--image-blend-mode);
 	object-fit: cover;
 	width: 100%;
 }

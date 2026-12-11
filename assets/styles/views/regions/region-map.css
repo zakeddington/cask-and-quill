@@ -1,3 +1,7 @@
+.sub-regions__title {
+	margin-left: 1.5rem;
+}
+
 .sub-regions__map {
 	align-self: start;
 	display: grid;
@@ -44,11 +48,12 @@
 }
 
 .sub-regions__list {
-	padding: 1rem 0;
+	padding: 1rem 1.5rem;
 	row-gap: 1rem;
 
-	@media (min-width: 768px) and (max-width: 1023px) {
-		row-gap: 0;
+	@media (min-width: 1024px) {
+		padding-left: 0;
+		padding-right: 0;
 	}
 }
 
@@ -58,12 +63,6 @@
 	padding-left: 1rem;
 	padding: 0.5rem 1rem;
 	transition: border-color 0.2s, color 0.2s;
-
-	@media (min-width: 768px) and (max-width: 1023px) {
-		border-left: 0;
-		border-top: 1px solid var(--color-border-primary);
-		padding: 1rem 0.5rem;
-	}
 
 	:last-child {
 		margin-bottom: 0;
